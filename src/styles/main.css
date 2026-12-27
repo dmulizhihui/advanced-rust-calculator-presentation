@@ -400,6 +400,11 @@ bdi {
     background: none;
     border-bottom-color: var(--line);
   }
+  /* The highlighted Try action must stay readable when it is the active section. */
+  .nav-links .try-link a[aria-current='true'] {
+    background: var(--hl);
+    color: var(--on-hl);
+  }
   .nav-links .try-link a {
     grid-column: auto;
     border: 2px solid var(--line);
